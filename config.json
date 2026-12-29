@@ -1,0 +1,8 @@
+{
+  "maintenance": false,
+  "maintenance_message": "التطبيق تحت صيانة سريعة عشان نحسّن الخدمة. جرّب تاني بعد شوية.",
+  "min_supported_version": 1,
+  "update_message": "في نسخة أحدث من مواقيت. حدّث التطبيق عشان يشتغل.",
+  "update_url": "https://github.com/mosheweka016/mawaqit-android/releases",
+  "updated_at": "2026-12-29"
+}
